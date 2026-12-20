@@ -1,4 +1,4 @@
-# Alex Morgan — Developer Portfolio
+# Riteshkumar Sharma — Developer Portfolio
 
 A responsive, single-page developer portfolio created for the Datheon Full Stack Web Development Internship Task 1.
 
