@@ -17,18 +17,6 @@ No build tools are required.
 1. Download and extract this folder.
 2. Open `index.html` in your browser.
 
-For a local development server, you can use the VS Code Live Server extension.
-
-## Customize before submission
-Search the files for the sample identity and replace:
-- `Alex Morgan` / `alex.dev` with your name and preferred branding
-- `hello@example.com` with your email
-- Sample project titles, descriptions, tech stacks, and project links with your real work
-- Resume timeline and skills with your real information
-- GitHub and LinkedIn profile URLs in the contact section
-
-The three featured projects are illustrative placeholders. Do not submit them as completed personal work unless you have actually built them. Add your real repository and live-demo URLs to each project.
-
 ## Deploy
 
 ### GitHub Pages
