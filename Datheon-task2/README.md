@@ -28,7 +28,7 @@ A responsive task manager built with HTML, CSS and vanilla JavaScript.
 4. Under **Build and deployment**, choose **Deploy from a branch**.
 5. Select branch **main** and folder **/(root)**, then click **Save**.
 6. Wait for the Pages deployment to finish. Your public website link will appear in the Pages section, usually:
-   `https://YOUR-USERNAME.github.io/focusflow-task-manager/`
+   `[https://YOUR-USERNAME.github.io/focusflow-task-manager/](https://github.com/sharmariteshkumar/Datheon_Full_Stack_Web_Development_Internship/blob/main/Datheon-task2)`
 
 ## Project files
 - `index.html` — page structure
