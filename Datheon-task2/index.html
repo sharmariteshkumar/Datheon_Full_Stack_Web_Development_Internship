@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="A simple task manager with categories, due dates, filters and local storage.">
+  <title>FocusFlow | Task Manager</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <main class="app">
+    <header class="header">
+      <div class="brand"><div class="logo">✓</div><div><h1>FocusFlow</h1><div class="subtitle">A clearer day starts with a clear plan.</div></div></div>
+      <button class="btn primary" id="addTaskButton" type="button">＋ Add task</button>
+    </header>
+
+    <section class="stats" aria-label="Task summary">
+      <div class="stat"><div class="stat-label">Total tasks</div><div class="stat-number" id="totalCount">0</div><small>Everything on your list</small></div>
+      <div class="stat"><div class="stat-label">In progress</div><div class="stat-number" id="activeCount">0</div><small>One step at a time</small></div>
+      <div class="stat"><div class="stat-label">Completed</div><div class="stat-number" id="completedCount">0</div><small id="progressText">Start with one small task</small></div>
+    </section>
+
+    <section class="panel">
+      <div class="toolbar">
+        <div class="tabs" role="group" aria-label="Task status filters">
+          <button class="tab active" data-filter="all" type="button">All</button>
+          <button class="tab" data-filter="active" type="button">Active</button>
+          <button class="tab" data-filter="completed" type="button">Completed</button>
+        </div>
+        <div class="filters">
+          <input id="searchInput" type="search" placeholder="Search tasks..." aria-label="Search tasks">
+          <select id="categoryFilter" aria-label="Filter by category">
+            <option value="all">All categories</option><option>Work</option><option>Personal</option><option>Study</option><option>Other</option>
+          </select>
+          <select id="sortBy" aria-label="Sort tasks">
+            <option value="custom">Custom order</option><option value="due">Due date</option><option value="newest">Newest first</option><option value="az">A–Z</option>
+          </select>
+        </div>
+      </div>
+      <div class="task-list" id="taskList"></div>
+      <footer class="footer"><span id="shownCount">0 tasks shown</span><span>Saved automatically in this browser</span></footer>
+    </section>
+  </main>
+
+  <div class="modal-backdrop" id="modalBackdrop">
+    <section class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <h2 id="modalTitle">Add a task</h2>
+      <form id="taskForm">
+        <div class="field"><label for="taskTitle">TASK NAME *</label><input id="taskTitle" type="text" maxlength="120" required placeholder="What needs to get done?"></div>
+        <div class="field"><label for="taskCategory">CATEGORY</label><select id="taskCategory"><option>Work</option><option>Personal</option><option>Study</option><option>Other</option></select></div>
+        <div class="field"><label for="taskDue">DUE DATE</label><input id="taskDue" type="date"></div>
+        <div class="modal-actions"><button class="btn secondary" id="cancelButton" type="button">Cancel</button><button class="btn primary" type="submit">Save task</button></div>
+      </form>
+    </section>
+  </div>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
